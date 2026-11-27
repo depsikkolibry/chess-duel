@@ -1,0 +1,16 @@
+{
+  "name": "Шахматы · Дуэль",
+  "short_name": "Шахматы",
+  "description": "Элегантные шахматы на двоих — устанавливаемое PWA",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060910",
+  "theme_color": "#060910",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
